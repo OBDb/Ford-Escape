@@ -40,5 +40,5 @@ test_cases:
     7E804414488BE
     NO DATA
 - expected_values:
-    EQ_RAT: 1.5289
-  response: 7E8044144C3B3
+    EQ_RAT: 1.52484
+  response: 7E8044144C32E
