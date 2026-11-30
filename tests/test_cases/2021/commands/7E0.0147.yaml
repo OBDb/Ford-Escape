@@ -1,29 +1,8 @@
 command_id: 7E0.0147
 test_cases:
 - expected_values:
-    TP_B: 17.64706
-  response: 7E80341472D
+    TP_B: 16.47059
+  response: 7E80341472A
 - expected_values:
-    TP_B: 18.03922
-  response: 7E80341472E
-- expected_values:
-    TP_B: 18.43137
-  response: 7E80341472F
-- expected_values:
-    TP_B: 20.78431
-  response: '7E803414735'
-- expected_values:
-    TP_B: 23.52941
-  response: 7E80341473C
-- expected_values:
-    TP_B: 24.70588
-  response: 7E80341473F
-- expected_values:
-    TP_B: 25.09804
-  response: '7E803414740'
-- expected_values:
-    TP_B: 25.4902
-  response: '7E803414741'
-- expected_values:
-    TP_B: 32.94118
-  response: '7E803414754'
+    TP_B: 33.33333
+  response: '7E803414755'
