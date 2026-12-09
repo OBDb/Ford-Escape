@@ -45,6 +45,6 @@ supported_commands_by_ecu:
   - 7E0.7E8.220700:ESCAPE_IAT_FAULT
 unsupported_commands_by_ecu:
   "760":
-  - 760.768.222B06:ESCAPE_FR_VSS
+  - 760.768.222B06
   "7E0":
   - 7E0.7E8.22030F:ESCAPE_CL
