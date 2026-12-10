@@ -16,6 +16,11 @@ test_cases:
     221E1C1
     7E805621E1C04F6
 - expected_values:
+    ESCAPE_TOT: 95.25
+  response: |-
+    221E1C1
+    7E805621E1C05F4
+- expected_values:
     ESCAPE_TOT: 0.6875
   response: 7E805621E1C000B
 - expected_values:
