@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.220338
+test_cases:
+- expected_values:
+    ESCAPE_ETC_TRIM_LRN: 0.91992
+  response: 7E80562033801D7
+- expected_values:
+    ESCAPE_ETC_TRIM_LRN: 0.96094
+  response: 7E80562033801EC
+- expected_values:
+    ESCAPE_ETC_TRIM_LRN: 1.11719
+  response: 7E805620338023C

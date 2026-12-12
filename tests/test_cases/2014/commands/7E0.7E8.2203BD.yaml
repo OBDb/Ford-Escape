@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.2203BD
+test_cases:
+- expected_values:
+    ESCAPE_CL_LC: 0
+  response: 7E8056203BD0000
+- expected_values:
+    ESCAPE_CL_LC: 0.01318
+  response: 7E8056203BD006C
+- expected_values:
+    ESCAPE_CL_LC: 0.01514
+  response: 7E8056203BD007C
+- expected_values:
+    ESCAPE_CL_LC: -0.01624
+  response: 7E8056203BDFF7B
+- expected_values:
+    ESCAPE_CL_LC: -0.01611
+  response: 7E8056203BDFF7C
+- expected_values:
+    ESCAPE_CL_LC: -0.01575
+  response: 7E8056203BDFF7F
+- expected_values:
+    ESCAPE_CL_LC: -0.00989
+  response: 7E8056203BDFFAF

@@ -3,3 +3,18 @@ test_cases:
 - expected_values:
     ESCAPE_TOT: 80.8125
   response: 7E805621E1C050D
+- expected_values:
+    ESCAPE_TOT: 98.25
+  response: 7E805621E1C0624
+- expected_values:
+    ESCAPE_TOT: 98.5625
+  response: 7E805621E1C0629
+- expected_values:
+    ESCAPE_TOT: 98.875
+  response: 7E805621E1C062E
+- expected_values:
+    ESCAPE_TOT: 99.1875
+  response: 7E805621E1C0633
+- expected_values:
+    ESCAPE_TOT: 99.4375
+  response: 7E805621E1C0637

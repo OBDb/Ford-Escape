@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.220466|f=2013-
+test_cases:
+- expected_values:
+    ESCAPE_TIP_DES_ABS: 14.30388
+  response: '7E8056204663280'
+- expected_values:
+    ESCAPE_TIP_DES_ABS: 14.33707
+  response: 7E805620466329E
+- expected_values:
+    ESCAPE_TIP_DES_ABS: 14.3415
+  response: 7E80562046632A2
+- expected_values:
+    ESCAPE_TIP_DES_ABS: 14.38465
+  response: 7E80562046632C9
+- expected_values:
+    ESCAPE_TIP_DES_ABS: 14.48423
+  response: '7E8056204663323'
+- expected_values:
+    ESCAPE_TIP_DES_ABS: 14.48644
+  response: '7E8056204663325'
+- expected_values:
+    ESCAPE_TIP_DES_ABS: 14.54619
+  response: 7E805620466335B
+- expected_values:
+    ESCAPE_TIP_DES_ABS: 15.00535
+  response: 7E80562046634FA
