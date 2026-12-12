@@ -1,0 +1,11 @@
+command_id: 726.22412A|f=2023-;-2019
+test_cases:
+- expected_values:
+    ESCAPE_DRIVER_WINDOW: 242
+  response: 72E0562412A00F2
+- expected_values:
+    ESCAPE_DRIVER_WINDOW: 243
+  response: 72E0562412A00F3
+- expected_values:
+    ESCAPE_DRIVER_WINDOW: 248
+  response: 72E0562412A00F8

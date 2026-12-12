@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.22F443
+test_cases:
+- expected_values:
+    ESCAPE_ENG_LOAD_ACT: 0
+  response: 7E80562F4430000
+- expected_values:
+    ESCAPE_ENG_LOAD_ACT: 20
+  response: 7E80562F4430033
+- expected_values:
+    ESCAPE_ENG_LOAD_ACT: 20.39216
+  response: 7E80562F4430034
+- expected_values:
+    ESCAPE_ENG_LOAD_ACT: 22.7451
+  response: 7E80562F443003A
+- expected_values:
+    ESCAPE_ENG_LOAD_ACT: 23.92157
+  response: 7E80562F443003D
+- expected_values:
+    ESCAPE_ENG_LOAD_ACT: 26.66667
+  response: 7E80562F4430044
+- expected_values:
+    ESCAPE_ENG_LOAD_ACT: 32.94118
+  response: 7E80562F4430054
+- expected_values:
+    ESCAPE_ENG_LOAD_ACT: 46.66667
+  response: 7E80562F4430077

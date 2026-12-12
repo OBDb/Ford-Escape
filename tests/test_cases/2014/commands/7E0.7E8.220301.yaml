@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.220301
+test_cases:
+- expected_values:
+    ESCAPE_MAP_V: 0.63965
+  response: 7E805620301028F
+- expected_values:
+    ESCAPE_MAP_V: 0.69336
+  response: 7E80562030102C6
+- expected_values:
+    ESCAPE_MAP_V: 0.70312
+  response: 7E80562030102D0
+- expected_values:
+    ESCAPE_MAP_V: 0.75684
+  response: '7E8056203010307'
+- expected_values:
+    ESCAPE_MAP_V: 0.81055
+  response: 7E805620301033E
+- expected_values:
+    ESCAPE_MAP_V: 0.94238
+  response: 7E80562030103C5
+- expected_values:
+    ESCAPE_MAP_V: 0.99121
+  response: 7E80562030103F7
+- expected_values:
+    ESCAPE_MAP_V: 1.63086
+  response: '7E8056203010686'

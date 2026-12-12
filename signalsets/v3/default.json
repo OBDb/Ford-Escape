@@ -19,7 +19,7 @@
         }}
     }
   ]},
-{ "hdr": "726", "cmd": {"22": "412A"}, "freq": 1, "filter": { "to": 2019, "from": 2023 }, "dbgfilter": { "to": 2014, "years": [2016, 2018] },
+{ "hdr": "726", "cmd": {"22": "412A"}, "freq": 1, "filter": { "to": 2019, "from": 2023 }, "dbgfilter": { "to": 2013, "years": [2016, 2018] },
   "signals": [
     {"id": "ESCAPE_DRIVER_WINDOW", "path": "Windows", "fmt": { "len": 16, "max": 65535, "unit": "percent" }, "name": "Driver window"}
   ]},
@@ -131,11 +131,11 @@
   "signals": [
     {"id": "ESCAPE_TOT", "path": "Transmission", "fmt": { "len": 16, "max": 255, "min": -40, "div": 16, "sign": true, "unit": "celsius" }, "name": "Transmission oil temperature", "suggestedMetric": "transmissionFluidTemperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0301"}, "freq": 0.25, "dbgfilter": { "to": 2009, "years": [2011, 2014, 2018], "from": 2026 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0301"}, "freq": 0.25, "dbgfilter": { "to": 2009, "years": [2011, 2018], "from": 2026 },
   "signals": [
     {"id": "ESCAPE_MAP_V", "path": "Engine", "fmt": { "len": 16, "max": 5, "div": 1024, "unit": "volts" }, "name": "Manifold pressure sensor voltage", "description": "Typically varies from 1 volt at idle to 5 volts during wide open throttle."}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0307"}, "freq": 1, "dbgfilter": { "to": 2011, "years": [2014, 2018], "from": 2026 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0307"}, "freq": 1, "dbgfilter": { "to": 2011, "years": [2018], "from": 2026 },
   "signals": [
     {"id": "ESCAPE_LPFP_DUTY", "path": "Engine", "fmt": { "len": 16, "max": 100, "mul": 25, "div": 8192, "unit": "percent" }, "name": "Fuel pump duty cycle, low pressure"}
   ]},
@@ -143,11 +143,11 @@
   "signals": [
     {"id": "ESCAPE_CL", "path": "Engine", "fmt": { "len": 16, "max": 1.9999, "div": 32768, "unit": "scalar" }, "name": "Lambda, commanded", "description": "The ratio of oxygen in the combustion chamber compared to the amount that should have been present for ideal combustion."}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0316"}, "freq": 1, "dbgfilter": { "to": 2011, "years": [2014, 2018], "from": 2026 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0316"}, "freq": 1, "dbgfilter": { "to": 2011, "years": [2018], "from": 2026 },
   "signals": [
     {"id": "ESCAPE_VCT_INT_DUTY", "path": "Engine", "fmt": { "len": 16, "max": 100, "mul": 25, "div": 8192, "unit": "percent" }, "name": "Camshaft solenoid duty cycle, intake"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0317"}, "freq": 1, "filter": { "from": 2013 }, "dbgfilter": { "years": [2014, 2018], "from": 2025 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0317"}, "freq": 1, "filter": { "from": 2013 }, "dbgfilter": { "years": [2018], "from": 2025 },
   "signals": [
     {"id": "ESCAPE_VCT_EXH_DUTY", "path": "Engine", "fmt": { "len": 16, "max": 100, "mul": 25, "div": 8192, "unit": "percent" }, "name": "Camshaft solenoid duty cycle, exhaust"}
   ]},
@@ -155,7 +155,7 @@
   "signals": [
     {"id": "ESCAPE_VCT_INT_ACT", "path": "Engine", "fmt": { "len": 16, "max": 0, "div": 16, "unit": "degrees" }, "name": "Camshaft position, intake actual"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0319"}, "freq": 1, "filter": { "from": 2013 }, "dbgfilter": { "years": [2014, 2018], "from": 2025 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0319"}, "freq": 1, "filter": { "from": 2013 }, "dbgfilter": { "years": [2018], "from": 2025 },
   "signals": [
     {"id": "ESCAPE_VCT_EXH_ACT", "path": "Engine", "fmt": { "len": 16, "max": 50, "div": 16, "unit": "degrees" }, "name": "Camshaft position, exhaust actual"}
   ]},
@@ -163,7 +163,7 @@
   "signals": [
     {"id": "ESCAPE_VCT_INT_ERR", "path": "Engine", "fmt": { "len": 16, "max": 50, "min": -50, "div": 16, "sign": true, "unit": "degrees" }, "name": "Camshaft position error, intake"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "031B"}, "freq": 1, "filter": { "from": 2013 }, "dbgfilter": { "years": [2014, 2018], "from": 2025 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "031B"}, "freq": 1, "filter": { "from": 2013 }, "dbgfilter": { "years": [2018], "from": 2025 },
   "signals": [
     {"id": "ESCAPE_VCT_EXH_ERR", "path": "Engine", "fmt": { "len": 16, "max": 50, "div": 16, "unit": "degrees" }, "name": "Camshaft position error, exhaust"}
   ]},
@@ -179,7 +179,7 @@
   "signals": [
     {"id": "ESCAPE_PCM_CYL_HEAD_T_CORR", "path": "Engine", "fmt": { "len": 16, "max": 511.984375, "min": -512, "div": 64, "sign": true, "unit": "celsius" }, "name": "Cylinder head temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0338"}, "freq": 5, "dbgfilter": { "to": 2011, "years": [2014, 2018], "from": 2026 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0338"}, "freq": 5, "dbgfilter": { "to": 2011, "years": [2018], "from": 2026 },
   "signals": [
     {"id": "ESCAPE_ETC_TRIM_LRN", "path": "Engine", "fmt": { "len": 16, "max": 63.9, "min": -64, "div": 512, "sign": true, "unit": "degrees" }, "name": "Throttle control trim angle, learned"}
   ]},
@@ -187,7 +187,7 @@
   "signals": [
     {"id": "ESCAPE_TIP_V", "path": "Engine", "fmt": { "len": 16, "max": 5, "mul": 5, "div": 1024, "unit": "volts" }, "name": "Throttle inlet pressure sensor voltage"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "033E"}, "freq": 0.25, "filter": { "from": 2013 }, "dbgfilter": { "years": [2014, 2018], "from": 2025 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "033E"}, "freq": 0.25, "filter": { "from": 2013 }, "dbgfilter": { "years": [2018], "from": 2025 },
   "signals": [
     {"id": "ESCAPE_TIP_ABS", "path": "Engine", "fmt": { "len": 16, "max": 60, "mul": 37, "div": 33441, "unit": "psi" }, "name": "Throttle inlet pressure"}
   ]},
@@ -195,7 +195,7 @@
   "signals": [
     {"id": "ESCAPE_PCM_MISF_EVENTS_LATEST_CYC", "path": "Engine", "fmt": { "len": 32, "max": 4294967295, "unit": "scalar" }, "name": "Misfire events, latest cycle"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0353"}, "freq": 5, "dbgfilter": { "to": 2011, "years": [2014, 2018], "from": 2026 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0353"}, "freq": 5, "dbgfilter": { "to": 2011, "years": [2018], "from": 2026 },
   "signals": [
     {"id": "ESCAPE_BARO", "path": "Engine", "fmt": { "len": 16, "max": 20, "min": 8, "mul": 615, "div": 16963, "unit": "psi" }, "name": "Barometric pressure", "suggestedMetric": "barometricPressure"}
   ]},
@@ -247,7 +247,7 @@
   "signals": [
     {"id": "ESCAPE_AAT_V", "path": "Climate", "fmt": { "len": 16, "max": 5, "mul": 5, "div": 1023, "unit": "volts" }, "name": "Ambient temperature sensor voltage"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "03BB"}, "freq": 1, "filter": { "from": 2013 }, "dbgfilter": { "years": [2014, 2018], "from": 2025 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "03BB"}, "freq": 1, "filter": { "from": 2013 }, "dbgfilter": { "years": [2018], "from": 2025 },
   "signals": [
     {"id": "ESCAPE_VCT_EXH_DES", "path": "Engine", "fmt": { "len": 16, "max": 2047, "min": -2047, "div": 16, "sign": true, "unit": "degrees" }, "name": "Camshaft position, exhaust desired"}
   ]},
@@ -255,7 +255,7 @@
   "signals": [
     {"id": "ESCAPE_VCT_INT_DES", "path": "Engine", "fmt": { "len": 16, "max": 2047, "min": -2047, "div": 16, "sign": true, "unit": "degrees" }, "name": "Camshaft position, intake desired"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "03BD"}, "freq": 0.25, "dbgfilter": { "to": 2011, "years": [2014, 2018], "from": 2026 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "03BD"}, "freq": 0.25, "dbgfilter": { "to": 2011, "years": [2018], "from": 2026 },
   "signals": [
     {"id": "ESCAPE_CL_LC", "path": "Engine", "fmt": { "len": 16, "max": 3.9, "min": -4, "div": 8192, "sign": true, "unit": "scalar" }, "name": "Lambda correction"}
   ]},
@@ -267,15 +267,15 @@
   "signals": [
     {"id": "ESCAPE_HPFP_DES", "path": "Engine", "fmt": { "len": 16, "max": 3500, "mul": 1.4503773969, "unit": "psi" }, "name": "Fuel pressure, high desired"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "03E8"}, "freq": 5, "dbgfilter": { "to": 2011, "years": [2014, 2018], "from": 2026 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "03E8"}, "freq": 5, "dbgfilter": { "to": 2011, "years": [2018], "from": 2026 },
   "signals": [
     {"id": "ESCAPE_OAR", "path": "Engine", "fmt": { "len": 16, "max": 1, "min": -1, "div": 16384, "sign": true, "unit": "scalar" }, "name": "Octane adjustment"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "03EC"}, "freq": 0.25, "dbgfilter": { "to": 2009, "years": [2011, 2013, 2014, 2018], "from": 2026 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "03EC"}, "freq": 0.25, "dbgfilter": { "to": 2009, "years": [2011, 2013, 2018], "from": 2026 },
   "signals": [
     {"id": "ESCAPE_IGN_CORR_CYL1", "path": "Engine", "fmt": { "len": 16, "max": 63.9, "min": -64, "div": 512, "sign": true, "unit": "degrees" }, "name": "Ignition correction, cylinder 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0403"}, "freq": 2, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2018], "from": 2026 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0403"}, "freq": 2, "dbgfilter": { "to": 2011, "years": [2013, 2018], "from": 2026 },
   "signals": [
     {"id": "ESCAPE_KS1_RAW", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "scalar" }, "name": "Knock sensor, 1"}
   ]},
@@ -307,7 +307,7 @@
   "signals": [
     {"id": "ESCAPE_WGDC", "path": "Engine", "fmt": { "len": 16, "max": 100, "mul": 100, "div": 32768, "unit": "percent" }, "name": "Wastegate duty cycle"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0466"}, "freq": 0.25, "filter": { "from": 2013 }, "dbgfilter": { "to": 2014, "years": [2018], "from": 2025 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0466"}, "freq": 0.25, "filter": { "from": 2013 }, "dbgfilter": { "to": 2013, "years": [2018], "from": 2025 },
   "signals": [
     {"id": "ESCAPE_TIP_DES_ABS", "path": "Engine", "fmt": { "len": 16, "max": 72.5, "mul": 37, "div": 33441, "unit": "psi" }, "name": "Throttle inlet pressure, desired"}
   ]},
@@ -335,15 +335,15 @@
   "signals": [
     {"id": "ESCAPE_PCM_CYL_1_KNK_COMB_PERF_CNT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Knock counter, cylinder 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "05AD"}, "freq": 1, "filter": { "from": 2013, "to": 2022 }, "dbgfilter": { "to": 2014, "years": [2018] },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "05AD"}, "freq": 1, "filter": { "from": 2013, "to": 2022 }, "dbgfilter": { "to": 2013, "years": [2018] },
   "signals": [
     {"id": "ESCAPE_PCM_CYL_2_KNK_COMB_PERF_CNT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Knock counter, cylinder 2"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "05AE"}, "freq": 1, "filter": { "from": 2013, "to": 2022 }, "dbgfilter": { "to": 2014, "years": [2018] },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "05AE"}, "freq": 1, "filter": { "from": 2013, "to": 2022 }, "dbgfilter": { "to": 2013, "years": [2018] },
   "signals": [
     {"id": "ESCAPE_PCM_CYL_3_KNK_COMB_PERF_CNT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Knock counter, cylinder 3"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "05AF"}, "freq": 1, "filter": { "from": 2013, "to": 2022 }, "dbgfilter": { "to": 2014, "years": [2018, 2020] },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "05AF"}, "freq": 1, "filter": { "from": 2013, "to": 2022 }, "dbgfilter": { "to": 2013, "years": [2018, 2020] },
   "signals": [
     {"id": "ESCAPE_PCM_CYL_4_KNK_COMB_PERF_CNT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Knock counter, cylinder 4"}
   ]},
@@ -363,7 +363,7 @@
   "signals": [
     {"id": "ESCAPE_GRILL_SHUT_DC", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "Grill shutter duty cycle"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "091A"}, "freq": 0.25, "dbgfilter": { "to": 2006, "years": [2008, 2009, 2010, 2011, 2013, 2014, 2018], "from": 2026 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "091A"}, "freq": 0.25, "dbgfilter": { "to": 2006, "years": [2008, 2009, 2010, 2011, 2013, 2018], "from": 2026 },
   "signals": [
     {"id": "ESCAPE_ETC_ANG_DES", "path": "Engine", "fmt": { "len": 16, "max": 127.99, "div": 512, "unit": "degrees" }, "name": "Throttle angle, desired"}
   ]},
@@ -379,7 +379,7 @@
   "signals": [
     {"id": "ESCAPE_ERT", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "seconds" }, "name": "Engine run time"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1166"}, "freq": 0.5, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2018], "from": 2026 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1166"}, "freq": 0.5, "dbgfilter": { "to": 2011, "years": [2013, 2018], "from": 2026 },
   "signals": [
     {"id": "ESCAPE_EVAP_PURGE_CMD", "path": "Engine", "fmt": { "len": 16, "max": 100, "mul": 100, "div": 32768, "unit": "percent" }, "name": "Evaporative purge"}
   ]},
@@ -411,7 +411,7 @@
   "signals": [
     {"id": "ESCAPE_AXLE_GEAR_RATIO_MEAS", "path": "Transmission", "fmt": { "len": 16, "max": 10, "div": 4096, "unit": "scalar" }, "name": "Axle gear ratio, measured"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1E19"}, "freq": 1, "filter": { "to": 2019, "from": 2023 }, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2018], "from": 2025 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1E19"}, "freq": 1, "filter": { "to": 2019, "from": 2023 }, "dbgfilter": { "to": 2011, "years": [2013, 2018], "from": 2025 },
   "signals": [
     {"id": "ESCAPE_PCM_CMD_TRANS_GEAR_RATIO", "path": "Transmission", "fmt": { "len": 16, "max": 16, "mul": 16, "div": 65535, "unit": "scalar" }, "name": "Gear ratio, commanded"}
   ]},
@@ -473,11 +473,11 @@
   "signals": [
     {"id": "ESCAPE_STFT", "path": "Engine", "fmt": { "len": 8, "max": 99.2, "min": -100, "mul": 100, "div": 128, "add": -100, "unit": "percent" }, "name": "Fuel trim, short term", "suggestedMetric": "shortTermFuelTrim"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F407"}, "freq": 0.5, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2018], "from": 2026 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F407"}, "freq": 0.5, "dbgfilter": { "to": 2011, "years": [2013, 2018], "from": 2026 },
   "signals": [
     {"id": "ESCAPE_LTFT", "path": "Engine", "fmt": { "len": 8, "max": 99.2, "min": -100, "mul": 100, "div": 128, "add": -100, "unit": "percent" }, "name": "Fuel trim, long term"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F40B"}, "freq": 0.25, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2018], "from": 2026 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F40B"}, "freq": 0.25, "dbgfilter": { "to": 2011, "years": [2013, 2018], "from": 2026 },
   "signals": [
     {"id": "ESCAPE_MAP", "path": "Engine", "fmt": { "len": 8, "max": 36, "mul": 10000, "div": 68947, "unit": "psi" }, "name": "Manifold pressure", "suggestedMetric": "absoluteBoostPressure"}
   ]},
@@ -505,15 +505,15 @@
   "signals": [
     {"id": "ESCAPE_WARMUP_CLR", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Warm-ups since DTC clear"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F431"}, "freq": 60, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2018], "from": 2026 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F431"}, "freq": 60, "dbgfilter": { "to": 2011, "years": [2013, 2018], "from": 2026 },
   "signals": [
     {"id": "ESCAPE_DIST_DTC_CLR", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "kilometers" }, "name": "Distance since DTC clear", "suggestedMetric": "distanceSinceDTCsCleared"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F43C"}, "freq": 5, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2018], "from": 2026 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F43C"}, "freq": 5, "dbgfilter": { "to": 2011, "years": [2013, 2018], "from": 2026 },
   "signals": [
     {"id": "ESCAPE_CAT_TEMP", "path": "Engine", "fmt": { "len": 16, "max": 6513.5, "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "Catalyst temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F443"}, "freq": 0.5, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2018], "from": 2026 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F443"}, "freq": 0.5, "dbgfilter": { "to": 2011, "years": [2013, 2018], "from": 2026 },
   "signals": [
     {"id": "ESCAPE_ENG_LOAD_ACT", "path": "Engine", "fmt": { "len": 16, "max": 25700, "mul": 100, "div": 255, "unit": "percent" }, "name": "Engine load, actual", "suggestedMetric": "absoluteEngineLoad"}
   ]},

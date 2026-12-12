@@ -1,0 +1,26 @@
+command_id: 7E0.7E8.221166
+test_cases:
+- expected_values:
+    ESCAPE_EVAP_PURGE_CMD: 0
+  response: '7E8056211660000'
+- expected_values:
+    ESCAPE_EVAP_PURGE_CMD: 38.30566
+  response: '7E8056211663108'
+- expected_values:
+    ESCAPE_EVAP_PURGE_CMD: 54.74548
+  response: '7E8056211664613'
+- expected_values:
+    ESCAPE_EVAP_PURGE_CMD: 59.62219
+  response: 7E8056211664C51
+- expected_values:
+    ESCAPE_EVAP_PURGE_CMD: 65.58838
+  response: 7E80562116653F4
+- expected_values:
+    ESCAPE_EVAP_PURGE_CMD: 66.94031
+  response: 7E80562116655AF
+- expected_values:
+    ESCAPE_EVAP_PURGE_CMD: 81.61621
+  response: '7E8056211666878'
+- expected_values:
+    ESCAPE_EVAP_PURGE_CMD: 88.58643
+  response: '7E8056211667164'

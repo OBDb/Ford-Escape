@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.22F40B
+test_cases:
+- expected_values:
+    ESCAPE_MAP: 4.93132
+  response: 7E80462F40B22
+- expected_values:
+    ESCAPE_MAP: 5.51148
+  response: 7E80462F40B26
+- expected_values:
+    ESCAPE_MAP: 5.80156
+  response: 7E80462F40B28
+- expected_values:
+    ESCAPE_MAP: 6.96187
+  response: 7E80462F40B30
+- expected_values:
+    ESCAPE_MAP: 7.97714
+  response: 7E80462F40B37
+- expected_values:
+    ESCAPE_MAP: 8.99241
+  response: 7E80462F40B3E
+- expected_values:
+    ESCAPE_MAP: 14.64893
+  response: 7E80462F40B65
