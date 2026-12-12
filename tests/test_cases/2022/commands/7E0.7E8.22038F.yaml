@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22038F
 test_cases:
 - expected_values:
-    ESCAPE_ECT: 14.42188
-  response: 7E80562038F039B
+    ESCAPE_ECT: 13.25
+  response: 7E80562038F0350
 - expected_values:
     ESCAPE_ECT: 20
   response: 7E80562038F0500
