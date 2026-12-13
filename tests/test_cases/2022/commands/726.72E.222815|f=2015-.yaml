@@ -6,8 +6,8 @@ test_cases:
     222815
     72E05622815029A
 - expected_values:
-    ESCAPE_TP_RRO: 26.4
-  response: '72E056228150210'
+    ESCAPE_TP_RRO: 26.05
+  response: '72E056228150209'
 - expected_values:
     ESCAPE_TP_RRO: 29.65
   response: '72E0562281502510000'
