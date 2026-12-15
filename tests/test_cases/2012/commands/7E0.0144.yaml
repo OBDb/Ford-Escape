@@ -9,8 +9,8 @@ test_cases:
     EQ_RAT: 0.86896
   response: 7E80441446F3A
 - expected_values:
-    EQ_RAT: 0.97623
-  response: 7E80441447CF5
+    EQ_RAT: 0.99997
+  response: 7E80441447FFF
 - expected_values:
     EQ_RAT: 1
   response: '7E80441448000'
