@@ -24,13 +24,16 @@ test_cases:
     ESCAPE_ODO_726: 45930
   response: 72E0662DD0100B36A
 - expected_values:
+    ESCAPE_ODO_726: 62207
+  response: 72E0662DD0100F2FF
+- expected_values:
+    ESCAPE_ODO_726: 62208
+  response: 72E0662DD0100F300
+- expected_values:
     ESCAPE_ODO_726: 196027
   response: |-
     72E0662DD0102FDBA
     72E0662DD0102FDBB
-- expected_values:
-    ESCAPE_ODO_726: 196095
-  response: 72E0662DD0102FDFF
 - expected_values:
     ESCAPE_ODO_726: 196352
   response: 72E0662DD0102FF00
