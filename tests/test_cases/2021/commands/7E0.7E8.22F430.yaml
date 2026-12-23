@@ -22,6 +22,9 @@ test_cases:
     ESCAPE_WARMUP_CLR: 20
   response: 7E80462F43014
 - expected_values:
+    ESCAPE_WARMUP_CLR: 46
+  response: 7E80462F4302E
+- expected_values:
     ESCAPE_WARMUP_CLR: 48
   response: 7E80462F43030
 - expected_values:

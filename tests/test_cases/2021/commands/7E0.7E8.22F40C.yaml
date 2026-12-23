@@ -4,8 +4,8 @@ test_cases:
     ESCAPE_RPM: 0
   response: 7E80562F40C0000
 - expected_values:
-    ESCAPE_RPM: 1727
-  response: 7E80562F40C1AFC
+    ESCAPE_RPM: 1407.25
+  response: 7E80562F40C15FD
 - expected_values:
     ESCAPE_RPM: 1734.75
   response: |-
