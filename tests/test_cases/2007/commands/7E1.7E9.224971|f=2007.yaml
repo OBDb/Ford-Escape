@@ -1,0 +1,9 @@
+# Synthetic decoder examples for the 2007 Escape Hybrid.
+command_id: 7E1.7E9.224971|f=2007
+test_cases:
+- expected_values:
+    ESCAPE_HEV_GEN_INV_T: 60
+  response: '7E905624971003C'
+- expected_values:
+    ESCAPE_HEV_GEN_INV_T: -12
+  response: '7E905624971FFF4'

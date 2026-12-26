@@ -1,0 +1,13 @@
+# Synthetic decoder examples for the 2007 Escape Hybrid.
+command_id: 745.74D.224911|f=2007
+test_cases:
+- expected_values:
+    ESCAPE_HEV_MOD_T_MAX: 40
+    ESCAPE_HEV_MOD_T_MIN: 20
+    ESCAPE_HEV_MOD_T_AVG: 30
+  response: '74D07624911503C0346'
+- expected_values:
+    ESCAPE_HEV_MOD_T_MAX: 0
+    ESCAPE_HEV_MOD_T_MIN: -16
+    ESCAPE_HEV_MOD_T_AVG: -8
+  response: '74D0762491128180820'
