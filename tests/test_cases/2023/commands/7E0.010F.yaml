@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     IAT: 9
   response: 7E803410F31
+- expected_values:
+    IAT: 25
+  response: 7E803410F41
