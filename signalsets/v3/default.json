@@ -191,7 +191,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0334"}, "freq": 2, "dbgfilter": { "to": 2011, "years": [2013, 2014, 2015, 2016, 2018, 2019], "from": 2026 },
   "signals": [
-    {"id": "ESCAPE_PCM_CYL_HEAD_T_CORR", "path": "Engine", "fmt": { "len": 16, "max": 511.984375, "min": -512, "div": 64, "sign": true, "unit": "celsius" }, "name": "Cylinder head temperature"}
+    {"id": "ESCAPE_PCM_CYL_HEAD_T_CORR", "path": "Engine", "fmt": { "len": 16, "max": 511.9843, "min": -512, "div": 64, "sign": true, "unit": "celsius" }, "name": "Cylinder head temperature"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0338"}, "freq": 5, "dbgfilter": { "to": 2011, "years": [2018], "from": 2026 },
   "signals": [
@@ -223,19 +223,19 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0382"}, "freq": 1, "dbgfilter": { "to": 2011, "years": [2013, 2018], "from": 2026 },
   "signals": [
-    {"id": "ESCAPE_PCM_MISF_ACCEL_CYL1_NORM", "path": "Engine", "fmt": { "len": 8, "max": 1.984375, "min": -2, "div": 64, "sign": true, "unit": "scalar" }, "name": "Misfire acceleration, cylinder 1"}
+    {"id": "ESCAPE_PCM_MISF_ACCEL_CYL1_NORM", "path": "Engine", "fmt": { "len": 8, "max": 1.9843, "min": -2, "div": 64, "sign": true, "unit": "scalar" }, "name": "Misfire acceleration, cylinder 1"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0388"}, "freq": 1, "dbgfilter": { "to": 2011, "years": [2013, 2018], "from": 2026 },
   "signals": [
-    {"id": "ESCAPE_PCM_MISF_ACCEL_CYL2_NORM", "path": "Engine", "fmt": { "len": 8, "max": 1.984375, "min": -2, "div": 64, "sign": true, "unit": "scalar" }, "name": "Misfire acceleration, cylinder 2"}
+    {"id": "ESCAPE_PCM_MISF_ACCEL_CYL2_NORM", "path": "Engine", "fmt": { "len": 8, "max": 1.9843, "min": -2, "div": 64, "sign": true, "unit": "scalar" }, "name": "Misfire acceleration, cylinder 2"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "038A"}, "freq": 1, "dbgfilter": { "to": 2011, "years": [2013, 2018], "from": 2026 },
   "signals": [
-    {"id": "ESCAPE_PCM_MISF_ACCEL_CYL3_NORM", "path": "Engine", "fmt": { "len": 8, "max": 1.984375, "min": -2, "div": 64, "sign": true, "unit": "scalar" }, "name": "Misfire acceleration, cylinder 3"}
+    {"id": "ESCAPE_PCM_MISF_ACCEL_CYL3_NORM", "path": "Engine", "fmt": { "len": 8, "max": 1.9843, "min": -2, "div": 64, "sign": true, "unit": "scalar" }, "name": "Misfire acceleration, cylinder 3"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "038B"}, "freq": 1, "dbgfilter": { "to": 2011, "years": [2013, 2018], "from": 2026 },
   "signals": [
-    {"id": "ESCAPE_PCM_MISF_ACCEL_CYL4_NORM", "path": "Engine", "fmt": { "len": 8, "max": 1.984375, "min": -2, "div": 64, "sign": true, "unit": "scalar" }, "name": "Misfire acceleration, cylinder 4"}
+    {"id": "ESCAPE_PCM_MISF_ACCEL_CYL4_NORM", "path": "Engine", "fmt": { "len": 8, "max": 1.9843, "min": -2, "div": 64, "sign": true, "unit": "scalar" }, "name": "Misfire acceleration, cylinder 4"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "038E"}, "freq": 5, "dbgfilter": { "to": 2011, "years": [2018], "from": 2026 },
   "signals": [
@@ -251,7 +251,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0398"}, "freq": 1,
   "signals": [
-    {"id": "ESCAPE_PCM_MISF_ACCEL_CYL6_NORM", "path": "Engine", "fmt": { "len": 8, "max": 1.984375, "min": -2, "div": 64, "sign": true, "unit": "scalar" }, "name": "Misfire acceleration, cylinder 6"}
+    {"id": "ESCAPE_PCM_MISF_ACCEL_CYL6_NORM", "path": "Engine", "fmt": { "len": 8, "max": 1.9843, "min": -2, "div": 64, "sign": true, "unit": "scalar" }, "name": "Misfire acceleration, cylinder 6"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "03AF"}, "freq": 0.25, "dbgfilter": { "to": 2011, "years": [2013, 2018], "from": 2026 },
   "signals": [
@@ -363,7 +363,7 @@
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "05FC"}, "freq": 2, "filter": { "from": 2013 }, "dbgfilter": { "to": 2013, "years": [2018], "from": 2026 },
   "signals": [
-    {"id": "ESCAPE_PCM_CYL_HEAD_T_SENS_2_RAW", "path": "Engine", "fmt": { "len": 16, "max": 511.984375, "min": -512, "div": 64, "sign": true, "unit": "celsius" }, "name": "Cylinder head temperature, sensor 2"}
+    {"id": "ESCAPE_PCM_CYL_HEAD_T_SENS_2_RAW", "path": "Engine", "fmt": { "len": 16, "max": 511.9843, "min": -512, "div": 64, "sign": true, "unit": "celsius" }, "name": "Cylinder head temperature, sensor 2"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0604"}, "freq": 1, "filter": { "from": 2020 }, "dbgfilter": { "from": 2026 },
   "signals": [
