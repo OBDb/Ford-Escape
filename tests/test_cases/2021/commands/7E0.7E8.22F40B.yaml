@@ -4,5 +4,5 @@ test_cases:
     ESCAPE_MAP: 3.19086
   response: 7E80462F40B16
 - expected_values:
-    ESCAPE_MAP: 26.68717
-  response: 7E80462F40BB8
+    ESCAPE_MAP: 27.84748
+  response: 7E80462F40BC0
