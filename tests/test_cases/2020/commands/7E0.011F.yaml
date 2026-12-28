@@ -4,6 +4,9 @@ test_cases:
     RUNTM: 423
   response: 7E804411F01A7
 - expected_values:
+    RUNTM: 488
+  response: 7E804411F01E8
+- expected_values:
     RUNTM: 526
   response: 7E804411F020E
 - expected_values:
