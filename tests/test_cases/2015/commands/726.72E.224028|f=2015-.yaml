@@ -22,6 +22,9 @@ test_cases:
     ESCAPE_BATT_SOC: 10
   response: 72E046240280A
 - expected_values:
+    ESCAPE_BATT_SOC: 11
+  response: 72E046240280B
+- expected_values:
     ESCAPE_BATT_SOC: 12
   response: 72E046240280C
 - expected_values:
