@@ -97,6 +97,10 @@
     {"id": "ESCAPE_HEV_MOD_T_MIN", "path": "Battery", "fmt": {"bix": 8,  "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Battery module temperature, minimum"},
     {"id": "ESCAPE_HEV_MOD_T_AVG", "path": "Battery", "fmt": {"bix": 24, "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Battery module temperature, average"}
   ]},
+{ "hdr": "745", "rax": "74D", "dbg": true, "cmd": {"22": "4923"}, "freq": 5, "filter": { "from": 2005, "to": 2007 },
+  "signals": [
+    {"id": "ESCAPE_HEV_BAT_SOC", "path": "Battery", "fmt": { "len": 16, "max": 100, "mul": 100, "div": 65536, "unit": "percent" }, "name": "Traction battery state of charge", "suggestedMetric": "stateOfCharge"}
+  ]},
 { "hdr": "745", "rax": "74D", "dbg": true, "cmd": {"22": "A914"}, "freq": 5, "filter": { "from": 2005, "to": 2007 },
   "signals": [
     {"id": "ESCAPE_HEV_BAT_T", "path": "Battery", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Traction battery temperature"}
