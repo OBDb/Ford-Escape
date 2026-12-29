@@ -19,8 +19,8 @@ test_cases:
     7E804415E00C3
     7E804415E00C3
 - expected_values:
-    FUEL_RATE: 25.55
-  response: 7E804415E01FF
+    FUEL_RATE: 12.75
+  response: 7E804415E00FF
 - expected_values:
     FUEL_RATE: 52
   response: 7E804415E0410
