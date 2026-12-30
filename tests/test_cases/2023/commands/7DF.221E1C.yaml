@@ -10,5 +10,5 @@ test_cases:
     ESCAPE_TOT: -9.3125
   response: 7E805621E1CFF6B
 - expected_values:
-    ESCAPE_TOT: 0.6875
-  response: 7EE05621E1C000B
+    ESCAPE_TOT: 0.125
+  response: 7EE05621E1C0002
