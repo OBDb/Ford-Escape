@@ -4,11 +4,11 @@ test_cases:
     ESCAPE_ECT: 5.3125
   response: 7E80562038F0154
 - expected_values:
+    ESCAPE_ECT: 24
+  response: 7E80562038F0600
+- expected_values:
     ESCAPE_ECT: 59.98438
   response: 7E80562038F0EFF
-- expected_values:
-    ESCAPE_ECT: 64
-  response: 7E80562038F1000
 - expected_values:
     ESCAPE_ECT: 100.23438
   response: 7E80562038F190F
