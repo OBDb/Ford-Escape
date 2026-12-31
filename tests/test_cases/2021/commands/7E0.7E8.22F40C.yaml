@@ -12,5 +12,5 @@ test_cases:
     7E80562F40C1B05
     7E80562F40C1B1B
 - expected_values:
-    ESCAPE_RPM: 3867.75
-  response: 7E80562F40C3C6F
+    ESCAPE_RPM: 4908.25
+  response: 7E80562F40C4CB1
